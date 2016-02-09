@@ -10,7 +10,7 @@
 
 == Tutorial step 1 ==
 # In R2 a large amount of datasets are available for analysis and visualization. The numbered items in the main window will guide you through all the steps necessary to perform a task. In field '''1''' select “single dataset”, in field '''2''' choose “change 
-#: {{Imagesizel|ImageName=First_image_select_dataset.png|Captionfig='''Figure 1: In the main screen “Change dataset”.'''}}
+#: [[First_image_select_dataset.png]] Captionfig='''Figure 1: In the main screen “Change dataset”.'''
 # A pull-down menu appears containing a large collection of datasets available for all types of analyses R2 is offering 
 # Click on the desired dataset.
 #: {{Imagesizel|ImageName=UsingDatasets_SelectSpecificDatasetFromPullDownInR2.png|Captionfig='''Figure 2: Selecting datasets from the pull down menu on the main screen'''}}
