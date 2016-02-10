@@ -14,5 +14,4 @@ TOC
 .. toctree::
    :glob:
 
-   Working-with-Datasets-in-R2
    One-Gene-View
